@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tecno Feria 2026 | Acceso al Sistema</title>
+    
+    <!-- Íconos de Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Configuración con los colores EXACTOS de tu global.css y auth.css -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        azulFondo: '#00264d',     /* Fondo principal del login */
+                        azulBoton: '#003366',     /* Botón principal */
+                        azulBotonHover: '#001f3f',/* Hover del botón */
+                        rojoUAB: '#d32f2f',       /* Rojo oficial UABJB */
+                        celesteLink: '#4db8ff'    /* Enlace de Olvidé mi contraseña */
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<!-- Fondo principal oscuro extraído de tu CSS -->
+<body class="font-sans antialiased text-white bg-azulFondo overflow-x-hidden">
+
+    <section class="flex min-h-screen w-full">
+        
+        <!-- MITAD IZQUIERDA: Formulario -->
+        <div class="w-full lg:w-1/2 flex items-center justify-center p-8 z-10">
+            
+            <!-- TARJETA EFECTO CRISTAL (Glassmorphism de tu auth.css) -->
+            <div class="w-full max-w-md bg-white/10 backdrop-blur-[18px] border border-white/30 rounded-2xl p-10 shadow-[0_15px_35px_rgba(0,0,0,0.4)]">
+                
+                <h1 class="text-4xl font-extrabold leading-tight mb-2 tracking-tight">
+                    Bienvenido a la <br> Tecno Feria <span class="text-rojoUAB">2026</span>
+                </h1>
+                <p class="text-gray-300 mb-10 text-base">Ingrese su usuario habilitado para participar.</p>
+
+                <form class="space-y-5">
+                    
+                    <!-- Input Usuario -->
+                    <div>
+                        <label class="block text-sm font-semibold mb-2 text-white">Usuario / CI</label>
+                        <div class="relative group">
+                            <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+                                <i class="fas fa-user text-white/80"></i>
+                            </div>
+                            <!-- Input Cristal -->
+                            <input type="text" placeholder="Ej. Su carnet" required
+                                class="w-full pl-12 pr-4 py-3 bg-white/10 border border-white/25 rounded-xl focus:bg-white/20 focus:border-white/60 focus:shadow-[0_0_10px_rgba(255,255,255,0.2)] outline-none transition-all text-white placeholder-white/60">
+                        </div>
+                    </div>
+
+                    <!-- Input Contraseña -->
+                    <div>
+                        <label class="block text-sm font-semibold mb-2 text-white">Contraseña</label>
+                        <div class="relative group">
+                            <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+                                <i class="fas fa-lock text-white/80"></i>
+                            </div>
+                            <!-- Input Cristal -->
+                            <input type="password" placeholder="••••••••" required
+                                class="w-full pl-12 pr-4 py-3 bg-white/10 border border-white/25 rounded-xl focus:bg-white/20 focus:border-white/60 focus:shadow-[0_0_10px_rgba(255,255,255,0.2)] outline-none transition-all text-white placeholder-white/60">
+                        </div>
+                    </div>
+
+                    <!-- Recordarme y Olvidé contraseña -->
+                    <div class="flex items-center justify-between mt-2">
+                        <label class="flex items-center text-sm cursor-pointer text-white font-medium hover:opacity-80 transition">
+                            <!-- Checkbox estilo custom -->
+                            <input type="checkbox" class="mr-2 w-4 h-4 rounded border-white/30 text-azulBoton focus:ring-0 bg-white/10">
+                            Recordarme
+                        </label>
+                        <a href="#" class="text-sm font-bold text-celesteLink hover:text-white hover:underline transition-colors">
+                            ¿Olvidaste tu contraseña?
+                        </a>
+                    </div>
+
+                    <!-- Botón Ingresar -->
+                    <!-- Con enlace temporal a la administración para pruebas -->
+                    <button type="button" onclick="window.location.href='../admin/admin-proyectos.html'" 
+                        class="w-full mt-8 bg-azulBoton hover:bg-azulBotonHover text-white font-bold text-lg py-4 px-4 rounded-2xl shadow-lg hover:-translate-y-1 transition-all duration-300">
+                        Acceder al Sistema
+                    </button>
+                    
+                </form>
+            </div>
+        </div>
+
+        <!-- MITAD DERECHA: Imagen de Fondo y Logos -->
+        <div class="hidden lg:block lg:w-[55%] relative overflow-hidden bg-azulFondo shadow-[-15px_0_30px_rgba(0,0,0,0.25)]">
+            
+            <!-- Imagen de la feria -->
+            <img src="../assets/img/fondo_feria.png" alt="Feria Tecnológica" class="absolute inset-0 w-full h-full object-cover opacity-90">
+            
+            <!-- LOGOS INSTITUCIONALES -->
+            
+            <!-- Logo Izquierdo (Sistemas/UABJB) -->
+            <div class="absolute top-6 left-6 z-20">
+                <img src="../assets/img/logo_sistemas.png" alt="Sistemas UABJB" class="h-[60px] object-contain drop-shadow-[0_4px_6px_rgba(0,0,0,0.6)]">
+            </div>
+            
+            <!-- Logo Derecho (IISP) -->
+            <div class="absolute top-6 right-6 z-20">
+                <img src="../assets/img/logo_iisp.png" alt="IISP" class="h-[100px] object-contain drop-shadow-[0_4px_6px_rgba(0,0,0,0.6)]">
+            </div>
+            
+        </div>
+
+    </section>
+
+</body>
+</html>

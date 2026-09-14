@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tecno Feria 2026 | Mi Proyecto</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { theme: { extend: { colors: { azulUAB: '#003366', azulSec: '#001f3f', rojoUAB: '#d32f2f' } } } }
+    </script>
+</head>
+<body class="font-sans antialiased text-white bg-azulSec bg-[radial-gradient(circle_at_top_right,rgba(0,51,102,0.8),transparent)] min-h-screen">
+
+    <header class="fixed top-0 w-full bg-azulUAB z-50 text-white shadow-md">
+        <nav class="flex justify-between items-center px-6 md:px-12 py-4">
+            <div class="font-extrabold tracking-wide text-xs md:text-sm max-w-sm leading-tight">INSTITUTO DE INVESTIGACIÓN INTERACCIÓN SOCIAL Y POSGRADO</div>
+            <ul class="hidden lg:flex gap-6 items-center text-sm font-semibold">
+                <li><a href="index.html" class="hover:text-gray-300 transition">INICIO</a></li>
+                <li><a href="mi-proyecto.html" class="pb-1 border-b-[3px] border-rojoUAB">MI PROYECTO</a></li>
+                <li><a href="admin/admin-proyectos.html" class="hover:text-gray-300 transition">REGISTRO Y ADM.</a></li>
+                <li><a href="evaluacion.html" class="hover:text-gray-300 transition">EVALUACIÓN</a></li>
+                <li><a href="resultados.html" class="hover:text-gray-300 transition">RESULTADOS</a></li>
+                <li><a href="informes.html" class="hover:text-gray-300 transition">INFORMES</a></li>
+                <li><a href="Vistas_Externas/login.html" class="border border-white px-3 py-2 rounded text-white hover:bg-white/20 transition"><i class="fas fa-sign-out-alt"></i></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="pt-32 pb-16 px-6">
+        <div class="max-w-4xl mx-auto">
+            <div class="mb-8">
+                <h2 class="text-4xl font-bold text-white"><i class="fas fa-laptop-code text-rojoUAB mr-2"></i> Mi Proyecto</h2>
+            </div>
+            
+            <div class="bg-white/10 backdrop-blur-md border border-white/15 shadow-2xl rounded-2xl p-8">
+                <h3 class="text-2xl font-bold text-white border-b-2 border-white/20 pb-3 mb-6"><i class="fas fa-file-code mr-2"></i> Subida de Documentación Oficial</h3>
+                
+                <form class="space-y-6">
+                    <div>
+                        <label class="block font-semibold text-gray-200 mb-2">Título del Proyecto</label>
+                        <input type="text" placeholder="Nombre de la innovación" required class="w-full p-4 bg-white/5 border border-white/20 rounded-lg text-white outline-none focus:bg-white/10 focus:border-white/50 focus:ring-1 focus:ring-white/50 transition placeholder-white/50">
+                    </div>
+                    <div>
+                        <label class="block font-semibold text-gray-200 mb-2">Tipo de Expositor</label>
+                        <select required class="w-full p-4 bg-white/5 border border-white/20 rounded-lg text-white outline-none focus:bg-white/10 focus:border-white/50 transition appearance-none">
+                            <option value="" disabled selected class="text-gray-800">Seleccione el perfil de los autores...</option>
+                            <option class="text-gray-800">Estudiantes (Pregrado)</option>
+                            <option class="text-gray-800">Docentes Investigadores</option>
+                            <option class="text-gray-800">Emprendimientos Tecnológicos</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block font-semibold text-gray-200 mb-2">Nombres de los Expositores</label>
+                        <textarea placeholder="Ej. Est. Aslhey Soto, Ing. María Gómez..." rows="3" required class="w-full p-4 bg-white/5 border border-white/20 rounded-lg text-white outline-none focus:bg-white/10 focus:border-white/50 transition placeholder-white/50"></textarea>
+                    </div>
+                    <div>
+                        <label class="block font-semibold text-gray-200 mb-2">Eje Temático</label>
+                        <select required class="w-full p-4 bg-white/5 border border-white/20 rounded-lg text-white outline-none focus:bg-white/10 focus:border-white/50 transition appearance-none">
+                            <option value="" disabled selected class="text-gray-800">Seleccione un eje temático...</option>
+                            <option class="text-gray-800">Desarrollo de software y aplicaciones móviles</option>
+                            <option class="text-gray-800">Inteligencia Artificial y Ciencia de Datos</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block font-semibold text-gray-200 mb-2">Subir Documentación (PDF)</label>
+                        <input type="file" accept=".pdf" required class="w-full p-3 bg-white/5 border border-white/20 rounded-lg text-white cursor-pointer file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-sm file:font-semibold file:bg-white/20 file:text-white hover:file:bg-white/30 transition">
+                    </div>
+                    <button type="submit" class="w-full bg-azulUAB hover:bg-azulSec text-white font-bold py-4 rounded-lg text-lg transition duration-300">
+                        Enviar Proyecto a Evaluación
+                    </button>
+                </form>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

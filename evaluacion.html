@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tecno Feria 2026 | Evaluación Técnica</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        azulNav: '#003366',       /* Azul vivo para la barra superior */
+                        azulFondo: '#001f3f',     /* Azul marino para el fondo */
+                        rojoUAB: '#d32f2f',
+                        azulBoton: '#0056b3'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans antialiased text-white bg-azulFondo bg-[radial-gradient(circle_at_top_right,rgba(0,51,102,0.8),transparent)] min-h-screen">
+
+    <header class="fixed top-0 w-full bg-azulNav z-50 text-white shadow-lg border-b border-white/10">
+        <nav class="flex justify-between items-center px-6 md:px-12 py-4 max-w-screen-2xl mx-auto">
+            <div class="font-extrabold tracking-wide text-xs md:text-sm max-w-sm leading-tight uppercase">INSTITUTO DE INVESTIGACIÓN INTERACCIÓN<br>SOCIAL Y POSGRADO</div>
+            <ul class="hidden lg:flex gap-6 items-center text-sm font-bold uppercase tracking-wider">
+                <li><a href="index.html" class="hover:text-gray-300 transition">INICIO</a></li>
+                <li><a href="mi-proyecto.html" class="hover:text-gray-300 transition">MI PROYECTO</a></li>
+                <li><a href="admin/admin-proyectos.html" class="hover:text-gray-300 transition">REGISTRO Y ADM.</a></li>
+                <!-- Pestaña activa -->
+                <li><a href="evaluacion.html" class="pb-1 border-b-[3px] border-rojoUAB">EVALUACIÓN</a></li>
+                <li><a href="resultados.html" class="hover:text-gray-300 transition">RESULTADOS</a></li>
+                <li><a href="informes.html" class="hover:text-gray-300 transition">INFORMES</a></li>
+                <li><a href="Vistas_Externas/login.html" class="border border-white/40 px-3 py-1.5 rounded text-white hover:bg-white/20 transition"><i class="fas fa-sign-out-alt"></i></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="pt-32 pb-16 px-6 max-w-3xl mx-auto">
+        
+        <div class="flex items-center justify-center gap-3 mb-8 text-center">
+            <i class="fas fa-clipboard-check text-rojoUAB text-4xl"></i>
+            <h2 class="text-4xl font-extrabold text-white">Evaluación Técnica</h2>
+        </div>
+        
+        <!-- Tarjeta de Cristal Translúcido -->
+        <div class="bg-white/10 backdrop-blur-md border border-white/20 shadow-2xl rounded-xl p-8 md:p-10 mb-6">
+            <h3 class="text-2xl font-bold text-white border-b border-white/20 pb-4 mb-6">Evaluación Tribunal (60% de Nota Final)</h3>
+            
+            <form class="space-y-6">
+                <!-- Selector Cristal -->
+                <div>
+                    <label class="block font-bold text-gray-200 mb-2">Seleccionar Proyecto a Evaluar</label>
+                    <select required class="w-full p-4 bg-white/5 border border-white/20 rounded-lg text-white outline-none focus:bg-white/10 focus:border-white/50 transition appearance-none">
+                        <option value="" disabled selected class="text-gray-800">Cargando proyectos...</option>
+                        <option class="text-gray-800">Proyecto de Prueba 1</option>
+                    </select>
+                </div>
+                
+                <!-- Documento Técnico -->
+                <div class="bg-black/20 p-5 rounded-lg border border-white/10">
+                    <p class="font-bold text-gray-200 mb-3"><i class="fas fa-file-alt mr-2 text-gray-400"></i> Documento Técnico del Proyecto</p>
+                    <!-- Botón desactivado transparente -->
+                    <button type="button" disabled class="w-full text-center bg-white/10 text-white/50 font-bold py-3 rounded-lg cursor-not-allowed border border-white/5">
+                        <i class="fas fa-eye mr-2"></i> Ver Documento Técnico
+                    </button>
+                </div>
+                
+                <!-- Puntaje Cristal -->
+                <div>
+                    <label class="block font-bold text-gray-200 mb-2">Puntaje Técnico (1-100)</label>
+                    <input type="number" min="0" max="100" placeholder="Ej. 85" required 
+                           class="w-full p-4 bg-white/5 border border-white/20 rounded-lg text-white outline-none focus:bg-white/10 focus:border-white/50 transition placeholder-gray-400">
+                </div>
+                
+                <!-- Observaciones Cristal -->
+                <div>
+                    <label class="block font-bold text-gray-200 mb-2">Observaciones o Retroalimentación</label>
+                    <input type="text" placeholder="Escriba aquí los comentarios..." 
+                           class="w-full p-4 bg-white/5 border border-white/20 rounded-lg text-white outline-none focus:bg-white/10 focus:border-white/50 transition placeholder-gray-400">
+                </div>
+                
+                <!-- Botón Enviar -->
+                <button type="submit" class="w-full bg-azulNav hover:bg-blue-800 text-white font-bold py-4 rounded-lg text-lg shadow-lg hover:shadow-xl transition duration-300 mt-2">
+                    Enviar Calificación Oficial
+                </button>
+            </form>
+        </div>
+    </main>
+</body>
+</html>
