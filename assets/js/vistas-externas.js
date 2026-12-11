@@ -1,5 +1,4 @@
 document.addEventListener('DOMContentLoaded', () => {
-<<<<<<< HEAD
     const leerUsuarios = () => {
         try {
             const raw = localStorage.getItem('tecnoferia_usuarios');
@@ -254,7 +253,3 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 });
-=======
-
-});
->>>>>>> 1b26567d4740e7e60c2c8b5985b7799cdadfe84a
