@@ -1,0 +1,31 @@
+.scroll-dash-tabla::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+.scroll-dash-tabla::-webkit-scrollbar-track {
+    background: #333;
+    border-radius: 0 0 8px 0;
+}
+.scroll-dash-tabla::-webkit-scrollbar-thumb {
+    background: #666;
+    border-radius: 4px;
+}
+.scroll-dash-tabla::-webkit-scrollbar-thumb:hover {
+    background: #888;
+}
+
+.scroll-tabla-proyectos::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+.scroll-tabla-proyectos::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.1);
+    border-radius: 0 15px 15px 0;
+}
+.scroll-tabla-proyectos::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+}
+.scroll-tabla-proyectos::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.4);
+}
